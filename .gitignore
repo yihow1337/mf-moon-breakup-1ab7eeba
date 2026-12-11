@@ -1,0 +1,13 @@
+# build / run output
+/output/
+output/
+*.pyc
+__pycache__/
+.venv/
+venv/
+
+# editor / OS cruft
+.DS_Store
+*.swp
+.idea/
+.vscode/
